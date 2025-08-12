@@ -17,4 +17,4 @@ these docs have no tracking software embeded in them
 
 they are hosted on cloudflare pages so there is a ping script in them allowing cloudflare to report our pages usage.
 
-you can inspect our code using the command `ctrl+shift+i` or by going to https://github.com/awfixers-stuff/docs.awfixeros.site
+you can inspect our code using the command `ctrl+shift+i` or by going to the [github repo](https://github.com/awfixers-stuff/docs.awfixeros.site)
