@@ -50,3 +50,91 @@ you, our clients, as the "user" or "end user" respectively
 we collect certian information pertianing to the operation of our services, such as the temporary retaination of IP Addresses that are used to access our servers in order to prevent spam and abuse, and the names and emails that you provide when you sign up for things like newslessers, our forum, and our chat platform. This information is not kept for longer than you are using the service and is never logged for reason of sale, marketing or advertising, and is not used to contact you in any way that you did not agree to when providing the information to us.
 
 </div>
+
+<div align="center">
+
+## Section Two: Our DNS and On Network Policy
+
+</div>
+
+<div style="text-align: justify;">
+
+we provide certian services, in this section we will detail the DNS and On Network Policy of our services. This means things like when we host your dotfiles, when we host your packages in Regi, and when we are the proxy between you and another DNS provider (a freight forwarder for DNS you could say)
+
+</div>
+
+
+
+
+
+
+<div align="center">
+
+### Post Script: Our Sub Processors
+
+</div>
+
+<div style="text-align: justify;">
+
+1. Discord
+  - you can find their privacy policy [here]()
+
+2. Digital Ocean
+  - you can find their privacy policy [here]()
+
+3. Fly.io
+  - you can find their privacy policy [here]()
+
+4. 1Password
+  - you can find their privacy policy [here]()
+
+5. Proton AG
+  - you can find their privacy policy [here]()
+
+6. Discourse
+  - you can find their privacy policy [here]()
+
+7. OpenStatus
+  - you can find their privacy policy [here]()
+
+8, Sentry (functional software llc)
+  - you can find their privacy policy [here]()
+
+9. Cloudflare
+  - you can find their privacy policy [here]()
+
+10. Payments:
+  - Stripe
+    - we use stripe to process Payments that are embedded into various products such as AWFixer Link and others. The use of Stripe is noted on the payment page.
+      - you can find their privacy policy [here]()
+
+  - Ko-Fi
+    - Ko-Fi is the host of our [kofi site](https://ko-fi.com/awfixer)
+      - you can find their privacy policy [here]()
+  - Buymeacoffee
+    - Buymeacoffee is the host of our [Buymeacoffee site](https://coff.ee/awfixer)
+      - you can find their privacy policy [here]()
+  - Patreon
+    - Patreonis the host of our [patreon site](https://patreon.com/awfixer)
+      - you can find their privacy policy [here]()
+
+11. Google LLC (via Youtube and Gmail)
+  - you can find their privacy policy [here]()
+
+12. GitLab
+  - we host a mirror of our code on GitLab
+  - you can find their privacy policy [here](https://about.gitlab.com/privacy/)
+
+13. GitHub
+  - we host a mirror of our code on GitHub
+  - you can find their privacy policy [here](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+
+14. Codeberg
+  - we host a mirror of our code on Codeberg
+  - you can find their privacy policy [here](https://codeberg.org/Codeberg/org/src/branch/main/PrivacyPolicy.md)
+
+15. Gitea
+  - we host a mirror of our code on Gitea
+  - you can find their privacy policy [here](https://about.gitea.com/privacy-policy/)
+
+</div>
