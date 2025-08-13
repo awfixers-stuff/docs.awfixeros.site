@@ -20,6 +20,7 @@
       "h5",
       "head",
       "header",
+      "hr",
       "html",
       "input",
       "kbd",
@@ -228,7 +229,9 @@
     ],
     "ids": [
       "TableOfContents",
+      "awfixeros-privacy-policy",
       "buttonColorMode",
+      "defenitions",
       "doks-docs-nav",
       "further-reading",
       "offcanvasNavMain",
@@ -242,6 +245,7 @@
       "searchResults",
       "searchToggleDesktop",
       "searchToggleMobile",
+      "section-one-information-we-collect",
       "socialMenu",
       "toc"
     ]
