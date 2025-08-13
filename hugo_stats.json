@@ -46,14 +46,9 @@
       "style",
       "summary",
       "svg",
-      "table",
-      "tbody",
       "template",
-      "th",
-      "thead",
       "time",
       "title",
-      "tr",
       "ul"
     ],
     "classes": [
@@ -170,7 +165,6 @@
       "mt-n3",
       "mx-2",
       "mx-auto",
-      "mx-xl-auto",
       "my-3",
       "nav",
       "nav-item",
@@ -268,6 +262,7 @@
       "section-two-our-dns-and-on-network-policy",
       "socialMenu",
       "the-first-main-reason",
+      "the-second-main-reason",
       "these-rights-are",
       "toc"
     ]
