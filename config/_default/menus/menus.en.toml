@@ -84,7 +84,12 @@
   url = "/privacy/"
   weight = 10
 
-# [[footer]]
-#   name = "Terms of Service"
-#   url = "/terms/"
-#   weight = 20
+[[footer]]
+  name = "Terms of Service"
+  url = "/tos/"
+  weight = 20
+
+[[footer]]
+  name = "EULA"
+  url = "/eula/"
+  weight = 20
