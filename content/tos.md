@@ -40,7 +40,7 @@ you, our clients, as the "user" or "end user" respectively
 
 <div align="center">
 
-## Section One: Your Rights
+# Section One: Your Rights
 
 </div>
 
@@ -48,9 +48,18 @@ you, our clients, as the "user" or "end user" respectively
 
 When you are using AWFixerOS you are granted certian rights that are not to be abuse, removed, or infringed on by the OS, the Company, the Providers, or any other party.
 
-### These Rights are:
+<div align="center">
 
-1. The Right to Privacy:
+## These Rights are:
 
+### 1. The Right to Privacy:
+
+</div>
+
+<div style="text-align: justify;">
+
+We believe that you have an unalienable right to privacy and will do our best to fight for your privacy at every step of the way. We do not collect privacy invading information and we instruct anyone who provides services related or on our Operating System to respect your privacy as well. When violations of this term are found, we removed and recursively find and remove any information we find to be in violation.
+
+if you believe you have found violations of this please send and email to `privacy@awfixer.com` and explain your findings in as much detail as possible.
 
 </div>
