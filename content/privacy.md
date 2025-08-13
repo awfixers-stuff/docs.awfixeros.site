@@ -67,7 +67,41 @@ We do not send any files that you upload to use to a 3rd party to be scanned or 
 
 </div>
 
+<div align="center">
 
+## Section Three:
+
+</div>
+
+<div style="text-align: justify;">
+
+we
+
+</div>
+
+<div align="center">
+
+## Section Four:
+
+</div>
+
+<div style="text-align: justify;">
+
+we
+
+</div>
+
+<div align="center">
+
+## Section Five:
+
+</div>
+
+<div style="text-align: justify;">
+
+we
+
+</div>
 
 
 

@@ -5,6 +5,7 @@ summary: "AWFixerOS User License Agreement"
 date: 2025-08-12T20:29:37-07:00
 lastmod: 2025-08-12T20:29:37-07:00
 draft: false
+type: "legal"
 seo:
   title: "End User License Agreement" # custom title (optional)
   description: "AWFixerOS End User License Agreement" # custom description (recommended)

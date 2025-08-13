@@ -1,13 +1,14 @@
 ---
 title: "Terms of Service"
-description: ""
-summary: ""
+description: "AWFixerOS Terms of Service"
+summary: "AWFixerOS Terms of Service"
 date: 2025-08-12T20:29:43-07:00
 lastmod: 2025-08-12T20:29:43-07:00
 draft: false
+type: "legal"
 seo:
-  title: "" # custom title (optional)
-  description: "" # custom description (recommended)
+  title: "Terms of Service" # custom title (optional)
+  description: "AWFixerOS Terms of Service" # custom description (recommended)
   canonical: "" # custom canonical URL (optional)
   noindex: false # false (default) or true
 ---
@@ -16,7 +17,8 @@ seo:
 
 # AWFixerOS Terms of Service
 
-This Policy is indicative of our Policy on all of our websites as well as in our greater software. You will find a list of sub processors and their defenitions at the bottom of this page.
+This Policy is ind
+type: "legal"icative of our Policy on all of our websites as well as in our greater software. You will find a list of sub processors and their defenitions at the bottom of this page.
 
 </div>
 
