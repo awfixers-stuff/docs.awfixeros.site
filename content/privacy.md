@@ -61,6 +61,10 @@ we collect certian information pertianing to the operation of our services, such
 
 we provide certian services, in this section we will detail the DNS and On Network Policy of our services. This means things like when we host your dotfiles, when we host your packages in Regi, and when we are the proxy between you and another DNS provider (a freight forwarder for DNS you could say)
 
+We do not send any files that you upload to use to a 3rd party to be scanned or looked at in any way, though when you choose to store files and send data through our servers they are all automatically scanned using preconfigured yara rules and a private clamav instance. Flagged files will be quarintined and the actor who pushed them will be blocked from using our services. This is to prevent abuse and legal recourse for storing malicious fils.
+
+> if one of your files is flagged it is sent to a que to be manually reviewed by one of our human engineers. You will be notified, your PAT will be rejected with a 5260 Rejection Code saying your account is blocked pending review. You can open a ticket about this in our [Discord Server](https://inv.wtf/deadinside)
+
 </div>
 
 
@@ -105,7 +109,7 @@ we provide certian services, in this section we will detail the DNS and On Netwo
   - openstatus powers our [Status Page](https://awfixer.online)
   - you can find their privacy policy [here](https://www.openstatus.dev/legal/privacy)
 
-8, Sentry (functional software llc)
+8. Sentry (functional software llc)
   - We use Sentry for Error and Log tracking in some of our web apps
   - we also use CodeCov which is a product of sentry.
   - you can find their privacy policy [here]()
