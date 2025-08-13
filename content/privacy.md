@@ -77,30 +77,42 @@ we provide certian services, in this section we will detail the DNS and On Netwo
 <div style="text-align: justify;">
 
 1. Discord
-  - you can find their privacy policy [here]()
+  - our main community is hosted on [Discord](https://inv.wtf/deadinside)
+  - you can find their privacy policy [here](https://discord.com/privacy)
 
 2. Digital Ocean
+  - we host things like our full stack custom apps, a CDN, and object storage on Digital Ocean
+  - Digital Ocean is also the host for things like our GitLab Instance and our Discourse Instance
   - you can find their privacy policy [here]()
 
 3. Fly.io
-  - you can find their privacy policy [here]()
+  - fly will be used to host our Docker Products in the future.
+  - you can find their privacy policy [here](https://fly.io/legal/privacy-policy/)
 
 4. 1Password
-  - you can find their privacy policy [here]()
+  - One Password is the password store and security backend of our Development Team
+  - you can find their privacy policy [here](https://support.1password.com/1password-privacy/)
 
 5. Proton AG
-  - you can find their privacy policy [here]()
+  - email domains such as `@awfixer.com` and `@awfixer.me` are hosted on Proton AG.
+  - you can find their privacy policy [here](https://proton.me/legal/privacy)
 
 6. Discourse
+  - we use a self hosted version of Discourse as our [Forum](https://awfixer.forum)
   - you can find their privacy policy [here]()
 
 7. OpenStatus
-  - you can find their privacy policy [here]()
+  - openstatus powers our [Status Page](https://awfixer.online)
+  - you can find their privacy policy [here](https://www.openstatus.dev/legal/privacy)
 
 8, Sentry (functional software llc)
+  - We use Sentry for Error and Log tracking in some of our web apps
+  - we also use CodeCov which is a product of sentry.
   - you can find their privacy policy [here]()
 
 9. Cloudflare
+  - Cloudflare provides our DNS and Hosting for many of our websites
+  - we also use [Pages.dev](https://pages.dev) which is a Cloudflare product
   - you can find their privacy policy [here]()
 
 10. Payments:
@@ -118,8 +130,10 @@ we provide certian services, in this section we will detail the DNS and On Netwo
     - Patreonis the host of our [patreon site](https://patreon.com/awfixer)
       - you can find their privacy policy [here]()
 
-11. Google LLC (via Youtube and Gmail)
-  - you can find their privacy policy [here]()
+11. Google LLC (via YouTube and Gmail)
+  - We Post videos on YouTube
+  - we also have a central Google Workspace account that we use for central admin emails
+  - you can find their privacy policy [here](https://policies.google.com/privacy)
 
 12. GitLab
   - we host a mirror of our code on GitLab
